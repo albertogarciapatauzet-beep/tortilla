@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galería de Tortillas</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ffcc00,#ff6600);
+    min-height:100vh;
+}
+
+header{
+    background:#c62828;
+    color:white;
+    text-align:center;
+    padding:20px;
+    box-shadow:0 4px 8px rgba(0,0,0,.3);
+}
+
+header h1{
+    font-size:2.5rem;
+}
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+}
+
+.tarjeta img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.info{
+    padding:15px;
+}
+
+.info h2{
+    color:#d84315;
+    margin-bottom:10px;
+}
+
+.precio{
+    font-size:1.4rem;
+    color:#2e7d32;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.contacto{
+    background:#fff3cd;
+    padding:20px;
+    margin-top:40px;
+    border-radius:15px;
+}
+
+.contacto h2{
+    color:#c62828;
+    margin-bottom:10px;
+}
+
+footer{
+    background:#c62828;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🌽 Galería de Tortillas Artesanales 🌽</h1>
+    <p>Las mejores tortillas de la región</p>
+</header>
+
+<div class="contenedor">
+
+    <div class="galeria">
+
+        <!-- Tarjeta 1 -->
+        <div class="tarjeta">
+            <img src="archivo/tortilla.jpeg.JPEG" alt="Tortilla de maíz">
+            <div class="info">
+                <h2>Tortilla de Maíz</h2>
+                <p>Elaborada con maíz nixtamalizado tradicional.</p>
+                <div class="precio">$25 MXN / Kg</div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2 -->
+        <div class="tarjeta">
+            <img src="imagenes/tortilla2.jpg" alt="Tortilla azul">
+            <div class="info">
+                <h2>Totopo</h2>
+                <p>Rica en sabor y tradición mexicana.</p>
+                <div class="precio">$35 MXN / Kg</div>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3 -->
+        <div class="tarjeta">
+            <img src="imagenes/tortilla3.jpg" alt="Tortilla artesanal">
+            <div class="info">
+                <h2>Masa</h2>
+                <p>Hecha a mano diariamente.</p>
+                <div class="precio">$40 MXN / Kg</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contacto">
+        <h2>📍 Ubicación</h2>
+        <p>Tlaxiaco</p>
+
+        <br>
+
+        <h2>📞 Contacto</h2>
+        <p>Teléfono: 953-000-0000</p>
+        <p>WhatsApp: 953-000-0000</p>
+        <p>Correo: ventas@mistortillas.com</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 ALBERTO GARCIA
+</footer>
+
+</body>
+</html>
